@@ -1,0 +1,11 @@
+{
+  "name": "at-thirty-public-demo",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "npx netlify-cli dev"
+  },
+  "dependencies": {
+    "@netlify/blobs": "^10.7.9"
+  }
+}
